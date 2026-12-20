@@ -203,5 +203,4 @@ cython_debug/
 .omo
 .tmp
 .codegraph
-.agents
-agents/*
+
