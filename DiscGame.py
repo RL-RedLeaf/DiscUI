@@ -192,6 +192,8 @@ class GameCoordinator():
                 self.pull_team = self.constants.BLUE_TEAM_ID
                 self.score_team_id = None
 
+            # 其实这四段逻辑完全可以抽成一个函数复用，当时是太懒了（ 下次一定
+
         else:
             raise RuntimeError("reset triggered without foul or score source")
 
