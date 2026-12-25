@@ -1430,4 +1430,4 @@ def run(player_num: int = 5, opponent: str = "tger", fps: int = 60, record: bool
 
 
 if __name__ == "__main__":
-    run(opponent="tger")
+    run(opponent="glm")
